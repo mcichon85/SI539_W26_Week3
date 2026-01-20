@@ -1,2 +1,2 @@
-# SI539_W26_Week3
-SI 539 Lecture - Week 3 - In-Class Exercise
+# Intro to CSS Activity
+Week 2 or 3 in-class exercises for intro to CSS
